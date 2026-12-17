@@ -1,0 +1,10 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portfolio case study managed in Contentful and published with GitHub Pages",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "engines": { "node": ">=18" }
+}
